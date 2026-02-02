@@ -1,0 +1,23 @@
+# Datasets
+dataset/
+dataset*/
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Ignore all train folders
+train*/
+**/train*/
+
+# But keep train4
+!train4/
+!**/train4/
+
+
+API/best_model.pth
+API/classes.json
+training_curves.png
+train_history.json
+API/*.pth
+*.pth
